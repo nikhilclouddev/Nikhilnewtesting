@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Delish Bites | Food Blog</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <a href="#home">Delish Bites</a>
+        <p>Simple recipes, tasty stories</p>
+      </div>
+      <button class="nav-toggle" aria-label="Open navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#posts">Recipes</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-content">
+        <h1>Welcome to Delish Bites</h1>
+        <p>Discover quick recipes, food stories, and kitchen inspiration for every meal.</p>
+        <a href="#posts" class="button">Browse Recipes</a>
+      </div>
+    </section>
+
+    <section class="featured-posts container" id="posts">
+      <div class="section-heading">
+        <h2>Latest Food Stories</h2>
+        <p>Fresh ideas for breakfast, lunch, dinner, and cozy snacks.</p>
+      </div>
+
+      <div class="posts-grid">
+        <article class="post-card">
+          <div class="post-image" style="background-image: url('https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=80');"></div>
+          <div class="post-content">
+            <span class="post-category">Breakfast</span>
+            <h3>Sunny Avocado Toast</h3>
+            <p>Easy morning fuel with creamy avocado, lemon zest, and a sprinkle of chili flakes.</p>
+            <a href="#" class="read-more">Read more</a>
+          </div>
+        </article>
+
+        <article class="post-card">
+          <div class="post-image" style="background-image: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80');"></div>
+          <div class="post-content">
+            <span class="post-category">Dinner</span>
+            <h3>One-Pan Lemon Pasta</h3>
+            <p>Bright, zesty pasta made in one skillet for a delicious weeknight dinner.</p>
+            <a href="#" class="read-more">Read more</a>
+          </div>
+        </article>
+
+        <article class="post-card">
+          <div class="post-image" style="background-image: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80');"></div>
+          <div class="post-content">
+            <span class="post-category">Snack</span>
+            <h3>Sweet Berry Yogurt Parfait</h3>
+            <p>Layered berries, yogurt, and granola for a refreshing snack or dessert.</p>
+            <a href="#" class="read-more">Read more</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="about section-bg" id="about">
+      <div class="container about-grid">
+        <div>
+          <h2>About Delish Bites</h2>
+          <p>Delish Bites is a simple food blog for home cooks who want quick, flavorful meals with minimal fuss. Expect seasonal recipes, kitchen tips, and family-friendly menu ideas.</p>
+          <ul>
+            <li>Easy recipes for busy days</li>
+            <li>Fresh ingredients and bold flavors</li>
+            <li>Helpful cooking tips and guides</li>
+          </ul>
+        </div>
+        <div class="about-image"></div>
+      </div>
+    </section>
+
+    <section class="subscribe container" id="contact">
+      <div class="subscribe-card">
+        <h2>Stay in the Kitchen</h2>
+        <p>Subscribe for new recipe ideas, food news, and easy meal plans.</p>
+        <form>
+          <input type="email" placeholder="Your email address" aria-label="Email address" required />
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year"></span> Delish Bites. Made for food lovers everywhere.</p>
+      <p>Follow us for more tasty inspiration.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
